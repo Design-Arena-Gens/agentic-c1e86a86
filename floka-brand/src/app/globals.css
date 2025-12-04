@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f5f0;
+  --foreground: #0f1f2a;
+  --color-floka-primary: #0d7575;
+  --color-floka-secondary: #f6684e;
+  --color-floka-forest: #25423b;
+  --color-floka-foam: #c1e2da;
+  --color-floka-stone: #e1d8cf;
+  --color-floka-ink: #1b2a34;
+  --radius-pill: 9999px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-floka-primary: var(--color-floka-primary);
+  --color-floka-secondary: var(--color-floka-secondary);
+  --color-floka-forest: var(--color-floka-forest);
+  --color-floka-foam: var(--color-floka-foam);
+  --color-floka-stone: var(--color-floka-stone);
+  --color-floka-ink: var(--color-floka-ink);
+  --font-sans: var(--font-brand-sans);
+  --font-display: var(--font-brand-serif);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-brand-sans);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-brand-serif);
+}
+
+.brand-grid {
+  display: grid;
+  gap: clamp(1.5rem, 2vw, 2.5rem);
+}
+
+.texture-card {
+  background-image: radial-gradient(
+      circle at 20% 20%,
+      rgba(245, 244, 241, 0.9) 0,
+      transparent 55%
+    ),
+    radial-gradient(circle at 80% 10%, rgba(217, 234, 230, 0.4) 0, transparent 60%);
+  backdrop-filter: blur(12px);
+}
